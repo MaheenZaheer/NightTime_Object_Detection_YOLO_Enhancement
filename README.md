@@ -143,7 +143,7 @@ The project aims to explore the relationship between image enhancement and objec
 **Maheen Zaheer**
 
 Computer Engineering Student  
-University of Engineering and Technology (UET), Lahore
+University of Engineering and Technology (UET)
 
 GitHub: [MaheenZaheer](https://github.com/MaheenZaheer)
 
